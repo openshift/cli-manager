@@ -3,7 +3,7 @@ module github.com/openshift/cli-manager
 go 1.26.0
 
 require (
-	github.com/go-git/go-git/v5 v5.19.0
+	github.com/go-git/go-git/v5 v5.19.2
 	github.com/google/go-containerregistry v0.20.6
 	github.com/openshift/api v0.0.0-20261103105328-7912bdb54653
 	github.com/openshift/build-machinery-go v0.0.0-20251023084048-5d77c1a5e5af
